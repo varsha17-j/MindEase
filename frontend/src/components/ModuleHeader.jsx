@@ -1,0 +1,3 @@
+import { Link } from 'react-router-dom'
+import { ArrowLeft } from 'lucide-react'
+export default function ModuleHeader({ eyebrow='MindEase activities', title, description, children }) { return <header className="mb-9"><Link to="/dashboard" className="inline-flex items-center gap-2 text-sm text-muted transition hover:text-ink"><ArrowLeft size={16}/> Back to MindEase</Link><p className="mt-7 text-sm font-medium text-[#668a77]">{eyebrow}</p><h1 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">{title}</h1><p className="mt-3 max-w-2xl leading-7 text-muted">{description}</p>{children}</header> }

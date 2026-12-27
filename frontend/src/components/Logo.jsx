@@ -1,0 +1,2 @@
+import { Leaf } from 'lucide-react'
+export default function Logo({ light = false }) { return <div className="flex items-center gap-2.5"><span className={`grid h-9 w-9 place-items-center rounded-full ${light ? 'bg-white/20 text-white' : 'bg-mint text-emerald-800'}`}><Leaf size={19} strokeWidth={1.8} aria-hidden="true" /></span><span className={`text-lg font-semibold tracking-tight ${light ? 'text-white' : 'text-ink'}`}>MindEase</span></div> }

@@ -1,0 +1,1 @@
+export default function ProgressBar({ current, total }) { return <div className="h-1.5 w-full overflow-hidden rounded-full bg-mint" aria-label={`Question ${current} of ${total}`}><div className="h-full rounded-full bg-[#6f9f88] transition-all duration-300" style={{ width: `${(current / total) * 100}%` }} /></div> }
